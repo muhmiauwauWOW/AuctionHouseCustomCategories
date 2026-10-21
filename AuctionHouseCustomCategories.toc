@@ -1,4 +1,4 @@
-﻿## Interface: 120105
+﻿## Interface: 120105, 16001
 ## Title: Auction House - Custom Categories
 ## Notes: Adds custom categories to auction house
 ## Version: @project-version@

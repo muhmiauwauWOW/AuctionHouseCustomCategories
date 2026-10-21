@@ -1,0 +1,12 @@
+## Interface: 16001
+## Title: Auction House - Custom Categories |cd3ff7d0aForever|r
+## Notes: Datapack for Forever
+## Version: @project-version@
+## Author: Muhmiauwau
+## DefaultState: Enabled
+## RequiredDeps: AuctionHouseCustomCategories
+## LoadOnDemand: 1
+## LoadWith: AuctionHouseCustomCategories
+
+categories.lua
+items.lua

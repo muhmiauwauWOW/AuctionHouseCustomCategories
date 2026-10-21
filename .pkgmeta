@@ -10,7 +10,8 @@ externals:
 
 move-folders:
   AuctionHouseCustomCategories/data/MN: AuctionHouseCustomCategories_Data_MN
-    
+  AuctionHouseCustomCategories/data/FE: AuctionHouseCustomCategories_Data_FE
+     
 
 ignore:
   - README.md
